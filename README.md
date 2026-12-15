@@ -2,7 +2,7 @@
 
 **Cross-Domain Prompt-Controlled Infrared and Visible Image Fusion**
 
-Tong Liu, Xuewei Li, Mei Yu, Yujie Diao, ZiJian Zhang, Zhiqiang Liu, and Ruiguo Yu
+Tong Liu, Xuewei Li, Mei Yu, Yujie Diao, Yuan Tian, Zhiqiang Liu, and Ruiguo Yu
 
 Tianjin University
 
